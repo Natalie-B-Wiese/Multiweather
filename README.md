@@ -3,7 +3,7 @@
 * Ruby version: 3.4.2
 
 * How to run the test suite: 
-I could not figure out how ot get the tests to run. I tried running system tests with '$ bin/rails test:system' but the command line didn't show anything and seemed to freeze.
+I could not figure out how to get the tests to run. I tried running system tests with '$ bin/rails test:system' but the command line didn't show anything and seemed to freeze.
 
 
 * How to use the app:
