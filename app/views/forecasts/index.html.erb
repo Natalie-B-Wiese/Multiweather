@@ -1,0 +1,9 @@
+<h1 class="title">Multiweather</h1>
+
+  <!-- renders all forecasts -->
+  <turbo-frame id="forecasts">
+    <%= render partial: "forecasts/forecast", collection: @forecasts %>
+  </turbo-frame>
+
+
+<%=render 'form' %>

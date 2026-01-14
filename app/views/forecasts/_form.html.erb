@@ -1,0 +1,47 @@
+<% your_ip=Forecast.get_ip_address() %>
+
+<turbo-frame id="new_forecast">
+  <!-- a form allowing a user to create a new forecast.-->
+  <div class='form-container'>
+
+
+
+  <% if @newForecast.errors.any? %>
+    <div class="alert alert-danger">
+      <ul>
+        <% @newForecast.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+
+
+
+    <%= form_with url: forecasts_path, method: :post do |form| %>
+      <h2>Add Another Location</h2>
+      <p>Enter either IP address or location (city, state, country)</p>
+
+      <div class='form-label-container'>
+          <%= form.label :ip, "IP Address" %>
+          <%= form.label :address %>
+      </div>
+
+      
+      <div class='form-input-container'>
+          <!--placeholder is the user's ip address -->
+          <%= form.text_field :ip, placeholder: your_ip %>
+
+          <p>or</p>
+
+          <!--make placeholder be the user's location? -->
+          <%= form.text_field :address, placeholder: "Raleigh, NC, United States" %>
+      </div>
+      
+      <div class='form-add-button'>
+          <%= form.submit "Add Location" %>
+      </div>
+    <% end %>
+  </div>
+</turbo-frame>
