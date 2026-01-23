@@ -3,8 +3,10 @@
 * Ruby version: 3.4.2
 
 * How to run the test suite: 
-I could not figure out how to get the tests to run. I tried running system tests with '$ bin/rails test:system' but the command line didn't show anything and seemed to freeze.
-
+Navigate to the folder in the command line. (eg $cd multiweather)
+$ bundle exec rspec
+Most tests should be successful. But some of the IP addresses tests I could no longer test since I had reached the limit on ipapi.
+Ignore the folder called "test". All tests are now in the folder "specs"
 
 * How to use the app:
 At the bottom of the page, enter either an IP address, or a location.
