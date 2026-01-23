@@ -18,7 +18,7 @@ class ForecastsController < ApplicationController
         #user entered an ip address
         if params[:ip].present?
             puts "Creating a forecast from an ip address"
-            ip_address=params[:ip];
+            ip_address=params[:ip]
             jsonData=Forecast.get_json_from_ip_address(ip_address)
             
             if jsonData['error']
